@@ -1681,6 +1681,22 @@
     (pad "VIN" thru_hole oval (at 45.72 -2.54) (size 1.7272 1.7272) (drill 1.016) (layers "*.Cu" "*.Mask") (tstamp a52433c0-6d88-4323-b15d-a8ff1d2450f5))
   )
 
+  (footprint "" (layer "B.Cu")
+    (tstamp add64dce-c3bb-4adf-bfcf-973e59c2d70c)
+    (at 109.45 137.45)
+    (attr board_only exclude_from_pos_files exclude_from_bom)
+    (fp_text reference "SERIAL" (at 0 0 180) (layer "B.SilkS") hide
+        (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror))
+      (tstamp 0b87dee4-1e08-45b8-9e79-9b2a1fc937db)
+    )
+    (fp_text value "JLC 2D barcode&Number 5x5" (at 0 0 180) (layer "B.SilkS") hide
+        (effects (font (size 1.27 1.27) (thickness 0.15)) (justify mirror))
+      (tstamp df841ac0-ee2c-4fe8-a0eb-38c25efc4f3d)
+    )
+    (fp_rect (start -2.5 2.5) (end 2.5 -2.5)
+      (stroke (width 0) (type default)) (fill solid) (layer "B.SilkS") (tstamp 5beb6d8d-3c8f-42fc-b61f-e9d411ea07fb))
+  )
+
   (gr_line (start 100 153.34) (end 100 100)
     (stroke (width 0.1) (type default)) (layer "Edge.Cuts") (tstamp 0c41bc68-82b7-4bd2-82d6-9db9ad628200))
   (gr_line (start 201.6 100) (end 201.6 153.34)
